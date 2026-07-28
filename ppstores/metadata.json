@@ -1,0 +1,6 @@
+{
+  "name": "PPstore",
+  "description": "PPstore - Ultimate Pet Care Ecosystem, Precision Radar, Exotic Marketplace, and AI Vet Triage.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
